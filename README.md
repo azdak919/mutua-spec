@@ -39,3 +39,13 @@ This repository carries a **distributed copy** for offline reading of the Standa
 | Scripts and validators | MPL-2.0 |
 
 See [`LICENSE.md`](./LICENSE.md) and [LICENSING.md](https://github.com/azdak919/mutua/blob/main/LICENSING.md).
+
+## Governance schemas
+
+Jurisdiction-neutral structured governance:
+
+- [`schemas/governance/organization-model.json`](./schemas/governance/organization-model.json)
+- [`schemas/governance/common.json`](./schemas/governance/common.json)
+- [`schemas/governance/resilience-report.json`](./schemas/governance/resilience-report.json)
+
+See [`02_LEGAL/governance/README.md`](./02_LEGAL/governance/README.md).
