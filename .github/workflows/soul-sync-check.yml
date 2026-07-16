@@ -1,0 +1,31 @@
+name: SOUL sync check
+
+on:
+  push:
+  pull_request:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  soul-must-match-hub:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch canonical SOUL from mutua hub
+        run: |
+          curl -fsSL \
+            "https://raw.githubusercontent.com/azdak919/mutua/main/SOUL.md" \
+            -o /tmp/SOUL.canonical.md
+      - name: Compare distributed copy
+        run: |
+          if ! cmp -s SOUL.md /tmp/SOUL.canonical.md; then
+            echo "::error::SOUL.md in mutua-spec diverges from azdak919/mutua (canonical)."
+            echo "Edit SOUL only on https://github.com/azdak919/mutua then re-sync this copy."
+            diff -u /tmp/SOUL.canonical.md SOUL.md || true
+            exit 1
+          fi
+          echo "SOUL.md matches canonical hub copy."
