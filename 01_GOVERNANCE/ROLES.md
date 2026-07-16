@@ -97,7 +97,7 @@ Safeguard the long-term structural integrity, mission fidelity, and institutiona
 **Responsibilities**  
 - Validate all changes to the core framework (`00_CORE/`).  
 - Serve as final arbitrator in unresolved disputes between Domain Maintainers.  
-- Oversee adherence to the Constitutional Charter, Core Principles, and COSL-1.0.  
+- Oversee adherence to the Constitutional Charter, Core Principles, and project licensing.  
 - Reassign domains or revoke authority when required.  
 - Ensure the 72-hour cooling-off protocol and consent-based decision process are respected.  
 - Act as the single point of external representation only within the strict bounds of the mission.
@@ -147,4 +147,4 @@ No role may be used to advance personal, political, religious, or external agend
 
 ---
 
-*This document defines the roles of Mutua. It operates under the authority of the [Core Principles](../00_CORE/MISSION_AND_PRINCIPLES.md) and the [Governance Framework](./GOVERNANCE_FRAMEWORK.md) and is protected under the [COSL-1.0](../LICENSE.md).*
+*This document defines the roles of Mutua. It operates under the authority of the [Core Principles](../00_CORE/MISSION_AND_PRINCIPLES.md) and the [Governance Framework](./GOVERNANCE_FRAMEWORK.md) and is protected under the [project licensing](../LICENSE.md).*

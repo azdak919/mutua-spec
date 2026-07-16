@@ -1,0 +1,15 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: mutua-spec
+Source: https://github.com/azdak919/mutua-spec
+
+Files: 00_CORE/** 01_GOVERNANCE/** 04_RFC/** *.md SOUL.md
+Copyright: Charles Tison
+License: CC-BY-SA-4.0
+
+Files: **/*.json **/schema*.json **/*schema*
+Copyright: Charles Tison
+License: Apache-2.0
+
+Files: **/*.py scripts/**
+Copyright: Charles Tison
+License: MPL-2.0

@@ -100,4 +100,4 @@ When a dispute arises between Maintainers:
 
 ---
 
-*This document defines the governance mechanics of Mutua. It operates under the authority of the [Core Principles](../00_CORE/) and is protected under the [COSL-1.0](../LICENSE.md).*
+*This document defines the governance mechanics of Mutua. It operates under the authority of the [Core Principles](../00_CORE/) and is protected under the [project licensing](../LICENSE.md).*

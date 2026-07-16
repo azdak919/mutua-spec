@@ -74,4 +74,4 @@ A decision is considered final only when all three conditions are met:
 
 ---
 
-*This document defines the decision-making process of Mutua. It operates under the authority of the [Core Principles](../00_CORE/) and is protected under the [COSL-1.0](../LICENSE.md).*
+*This document defines the decision-making process of Mutua. It operates under the authority of the [Core Principles](../00_CORE/) and is protected under the [project licensing](../LICENSE.md).*

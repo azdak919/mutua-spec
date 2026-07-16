@@ -57,4 +57,4 @@ Members accept that:
 
 ---
 
-*By joining the organization, the member acknowledges having read and accepted this Charter, the [Core Principles](./MISSION_AND_PRINCIPLES.md), and the [COSL-1.0](../LICENSE.md).*
+*By joining the organization, the member acknowledges having read and accepted this Charter, the [Core Principles](./MISSION_AND_PRINCIPLES.md), and the [project licensing](../LICENSE.md).*
