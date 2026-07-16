@@ -35,3 +35,9 @@ Canonical ids stay stable (`board.chair`). Organization labels may be creative f
 ## Resilience
 
 Studio runs scenario coverage and deterministic contradiction checks against a filled organization model. Results are design signals, not legal opinions.
+
+
+## Master document (Studio)
+
+Structured modules are assembled into a **single master document** for founders
+(ODT / printable HTML). JSON modules are not multi-file user delivery.
