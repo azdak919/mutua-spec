@@ -4,6 +4,8 @@ Normative core of the Mutua ecosystem: principles, intents, governance process, 
 
 **Not** the public marketing hub — that is [`azdak919/mutua`](https://github.com/azdak919/mutua).
 
+**Dashboard :** [vue Standard dans Mutua Forge](https://azdak919.github.io/mutua/forge.html#standard)
+
 ## Constitution
 
 The **canonical** `SOUL.md` lives in **[`azdak919/mutua`](https://github.com/azdak919/mutua/blob/main/SOUL.md)**.
@@ -49,3 +51,12 @@ Jurisdiction-neutral structured governance:
 - [`schemas/governance/resilience-report.json`](./schemas/governance/resilience-report.json)
 
 See [`02_LEGAL/governance/README.md`](./02_LEGAL/governance/README.md).
+
+## Validation locale
+
+```bash
+git diff --check
+cmp SOUL.md ../mutua/SOUL.md
+```
+
+Les validations de compatibilité des schémas et des packs s’exécutent depuis le dépôt frère `mutua-ops`. Responsabilité et contact : owner `azdak919`, changements via [CONTRIBUTING.md](./CONTRIBUTING.md).
