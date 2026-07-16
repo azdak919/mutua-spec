@@ -37,3 +37,11 @@ This repository was **extracted with `git filter-repo`** from [`azdak919/mutua`]
 | [mutua-jurisdictions](https://github.com/azdak919/mutua-jurisdictions) | Local law modules |
 | [mutua-studio](https://github.com/azdak919/mutua-studio) | Founder product |
 | [mutua-ops](https://github.com/azdak919/mutua-ops) | Bots & CI factory |
+
+## License and reuse
+
+- **License:** COSL-1.0 Draft — [`LICENSE.md`](./LICENSE.md)
+- **Matrix (hub):** https://github.com/azdak919/mutua/blob/main/LICENSING.md
+- **Canonical SOUL:** https://github.com/azdak919/mutua/blob/main/SOUL.md (distributed copy here is CI-checked)
+
+This repository holds normative Standard materials. Attribution and share-alike under COSL-1.0 apply to Modified Versions of the System. No silent relicense.
