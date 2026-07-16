@@ -41,3 +41,17 @@ Studio runs scenario coverage and deterministic contradiction checks against a f
 
 Structured modules are assembled into a **single master document** for founders
 (ODT / printable HTML). JSON modules are not multi-file user delivery.
+
+
+## Document profile (packs)
+
+Packs may set `document_profile` (no CSS):
+
+- `default_page_size`: `letter` | `a4`
+- `default_language`
+- `required_sections`, `section_order`
+- `title_template`
+- adoption / signature flags
+- mandatory notices
+
+Studio assembles via **GovernanceDocumentAssembler** into one master document tree shared by ODT and HTML renderers.
