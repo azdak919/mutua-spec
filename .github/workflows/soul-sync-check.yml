@@ -15,17 +15,21 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Fetch canonical SOUL from mutua hub
+      - name: Fetch canonical SOUL from published hub
         run: |
+          # Hub repo may be private; SOUL is CC-BY-SA-4.0 and is published
+          # with the GitHub Pages site (open content surface).
+          # Do not use raw.githubusercontent.com — it 404s on private repos.
           curl -fsSL \
-            "https://raw.githubusercontent.com/azdak919/mutua/main/SOUL.md" \
+            "https://azdak919.github.io/mutua/SOUL.md" \
             -o /tmp/SOUL.canonical.md
       - name: Compare distributed copy
         run: |
           if ! cmp -s SOUL.md /tmp/SOUL.canonical.md; then
-            echo "::error::SOUL.md in mutua-spec diverges from azdak919/mutua (canonical)."
-            echo "Edit SOUL only on https://github.com/azdak919/mutua then re-sync this copy."
+            echo "::error::SOUL.md in mutua-spec diverges from the published hub copy (CC-BY-SA-4.0)."
+            echo "Edit SOUL only on https://github.com/azdak919/mutua then re-sync this copy after Pages deploys."
+            echo "Canonical public URL: https://azdak919.github.io/mutua/SOUL.md"
             diff -u /tmp/SOUL.canonical.md SOUL.md || true
             exit 1
           fi
-          echo "SOUL.md matches canonical hub copy."
+          echo "SOUL.md matches published hub copy (azdak919.github.io/mutua/SOUL.md)."
