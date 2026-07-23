@@ -8,9 +8,11 @@ Normative core of the Mutua ecosystem: principles, intents, governance process, 
 
 ## Constitution
 
-The **canonical** `SOUL.md` lives in **[`azdak919/mutua`](https://github.com/azdak919/mutua/blob/main/SOUL.md)**.
+The **canonical** `SOUL.md` lives in **[`azdak919/mutua`](https://github.com/azdak919/mutua/blob/main/SOUL.md)** (license: **CC-BY-SA-4.0**).
 
-This repository carries a **distributed copy** for offline reading of the Standard. CI fails if the copy diverges from the hub. Edit SOUL only on `mutua`.
+Public copy (GitHub Pages): [`https://azdak919.github.io/mutua/SOUL.md`](https://azdak919.github.io/mutua/SOUL.md).
+
+This repository carries a **distributed copy** for offline reading of the Standard. CI compares against the published hub URL (open content; works even if the hub git repo is private). Edit SOUL only on `mutua`, wait for Pages deploy, then re-sync here.
 
 ## Layout
 
@@ -57,6 +59,8 @@ See [`02_LEGAL/governance/README.md`](./02_LEGAL/governance/README.md).
 ```bash
 git diff --check
 cmp SOUL.md ../mutua/SOUL.md
+# or against the published open copy:
+# curl -fsSL https://azdak919.github.io/mutua/SOUL.md | cmp - SOUL.md
 ```
 
 Les validations de compatibilité des schémas et des packs s’exécutent depuis le dépôt frère `mutua-ops`. Responsabilité et contact : owner `azdak919`, changements via [CONTRIBUTING.md](./CONTRIBUTING.md).
