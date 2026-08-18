@@ -1,4 +1,4 @@
-name: SOUL sync check
+name: Vérification
 
 on:
   push:
@@ -11,7 +11,8 @@ permissions:
   contents: read
 
 jobs:
-  soul-must-match-hub:
+  test:
+    name: test
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
