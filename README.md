@@ -1,3 +1,5 @@
+> **Dépôt archivé le 29 octobre 2026.** Son contenu vit maintenant dans [azdak919/mutua, dossier spec/](https://github.com/azdak919/mutua/tree/main/spec).
+
 # Mutua Standard (`mutua-spec`)
 
 Normative core of the Mutua ecosystem: principles, intents, governance process, and Standard RFCs.
